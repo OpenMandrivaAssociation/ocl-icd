@@ -17,10 +17,10 @@
 
 Name:		ocl-icd
 Version:	2.3.5
-Release:	%{?snapshot:0.%{snapshot}.}1
+Release:	%{?snapshot:0.%{snapshot}.}2
 Summary:	OpenCL ICD (Installable Client Driver) Bindings
 License:	BSD
-URL:		https://forge.imag.fr/projects/ocl-icd/
+URL:		https://github.com/OCL-dev/ocl-icd
 # See also https://github.com/OCL-dev/ocl-icd
 %if 0%{?snapshot:1}
 Source0:	https://github.com/OCL-dev/ocl-icd/archive/master.tar.gz
